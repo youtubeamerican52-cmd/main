@@ -1,0 +1,5 @@
+build_assets/audio/
+image-search/
+*.pyc
+__pycache__/
+

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECONOMICS UNLOCKED — 2-Video: Inflyatsiya nima va nega narxlar oshib boradi?</title>
+  <style>
+    :root {
+      --bg: #0f1116;
+      --card: #181b24;
+      --border: #2a2f3d;
+      --red: #e52828;
+      --gold: #facc15;
+      --text: #f4f4f6;
+      --muted: #9ca3af;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #1f2330 0%, var(--bg) 70%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 20px 60px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .brand {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+    .brand span { color: var(--red); }
+    .badge {
+      background: rgba(229, 40, 40, 0.16);
+      border: 1px solid var(--red);
+      color: #fca5a5;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .player-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
+      margin-bottom: 26px;
+    }
+    video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .meta-bar {
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .video-title { font-size: 1.2rem; font-weight: 800; }
+    .video-sub { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .dl-btn {
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      transition: opacity 0.15s;
+    }
+    .dl-btn:hover { opacity: 0.9; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 22px;
+    }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .panel h3 {
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .chapters { display: flex; flex-direction: column; gap: 8px; }
+    .ch-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s;
+    }
+    .ch-btn:hover {
+      border-color: var(--red);
+      background: rgba(229, 40, 40, 0.1);
+    }
+    .ch-time {
+      font-family: monospace;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(250, 204, 21, 0.12);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    .thumb-img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .style-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: #d1d5db;
+    }
+    .style-list li::before {
+      content: "✓ ";
+      color: #22c55e;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">ECONOMICS <span>UNLOCKED</span></div>
+      <div class="badge">PsychLoop Style • O‘zbek tilida (1080p HD)</div>
+    </div>
+
+    <div class="player-card">
+      <video id="vid" controls preload="metadata" poster="/videos/Economics_Unlocked_2_Thumbnail.jpg">
+        <source src="/videos/Economics_Unlocked_2_Inflyatsiya_Uzbek.mp4" type="video/mp4" />
+      </video>
+      <div class="meta-bar">
+        <div>
+          <div class="video-title">2-Video: Inflyatsiya nima va nega narxlar oshib boradi?</div>
+          <div class="video-sub">Davomiyligi: 3:07 • Ovoz: Tabiiy Jonli O‘zbek Inson Ovozi (Gapiring v2 Neural 24 kHz) • Format: 2D Hand-Drawn Animation</div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="dl-btn" style="background:#2a2f3d;" href="/videos/Economics_Unlocked_2_Ovoz_Uzbek.mp3" download>Ovozni yuklab olish (MP3)</a>
+          <a class="dl-btn" href="/videos/Economics_Unlocked_2_Inflyatsiya_Uzbek.mp4" download>Videoni yuklab olish (MP4)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="panel">
+        <h3>Ssenariy Boblari (Bosib o‘tish mumkin)</h3>
+        <div class="chapters">
+          <button class="ch-btn" onclick="seekTo(0.35)"><span class="ch-time">00:00</span><span><b>0. Kanal Kirishi:</b> Economics Unlocked — Iqtisodiyot sirlarini ochamiz</span></button>
+          <button class="ch-btn" onclick="seekTo(10.16)"><span class="ch-time">00:10</span><span><b>1. Intro — Kirish:</b> Kecha 10 000 so‘m, bugun 12 000 so‘m</span></button>
+          <button class="ch-btn" onclick="seekTo(30.65)"><span class="ch-time">00:31</span><span><b>2. Inflyatsiya nima?</b> Narxlar oshishi va 100 000 so‘m xarid qobiliyati</span></button>
+          <button class="ch-btn" onclick="seekTo(58.78)"><span class="ch-time">00:59</span><span><b>3. Asosiy sabablar:</b> Talab, ishlab chiqarish xarajati va pul massasi</span></button>
+          <button class="ch-btn" onclick="seekTo(97.47)"><span class="ch-time">01:37</span><span><b>4. Kundalik hayotga ta’siri:</b> Oziq-ovqat, daromad va oila farovonligi</span></button>
+          <button class="ch-btn" onclick="seekTo(125.25)"><span class="ch-time">02:05</span><span><b>5. Qanday nazorat qilinadi?</b> Markaziy bank, foiz stavkasi va taklif</span></button>
+          <button class="ch-btn" onclick="seekTo(153.78)"><span class="ch-time">02:34</span><span><b>6. Xulosa va Outro:</b> Moliyaviy qarorlar va obuna chaqirig‘i</span></button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>YouTube Muqova (PsychLoop Style)</h3>
+        <img class="thumb-img" src="/videos/Economics_Unlocked_2_Thumbnail.jpg" alt="Thumbnail" />
+        <ul class="style-list">
+          <li>Minimalist oq dumaloq boshli 2D personaj va kulrang ikkilamchi obrazlar</li>
+          <li>Qora konturli toza chiziqlar, iliq qog‘oz va qorong‘u spotlight fonlar</li>
+          <li>Ikki rangli (Oq/Qora + Yorqin Qizil) sarlavhalar va jonli subtitrlar</li>
+          <li>Sof o‘zbek tilida va o‘zbek aksentida ravon audio hikoya</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const v = document.getElementById('vid');
+    function seekTo(sec) {
+      v.currentTime = sec;
+      v.play();
+    }
+  </script>
+</body>
+</html>
