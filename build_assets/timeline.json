@@ -1,138 +1,139 @@
 {
   "sample_rate": 24000,
-  "total_duration": 211.434,
+  "total_duration": 187.012,
+  "voice_engine": "Gapiring v2 Neural Uzbek TTS (m1 human voice, 24 kHz)",
   "scenes": [
     {
       "index": 0,
       "id": "s01_title",
       "section": "0. KANAL KIRISHI",
       "text_display": "ECONOMICS UNLOCKED — Iqtisodiyot sirlarini sodda va tushunarli tarzda ochamiz.",
-      "tts_text": "Ekonomiks Anlokd. Iqtisodiyot sirlarini sodda va tushunarli tarzda ochamiz. Bugungi mavzu: Inflyatsiya nima va nega narxlar oshib boradi?",
+      "tts_text": "Economics Unlocked — iqtisodiyot sirlarini sodda va tushunarli tarzda ochamiz. [pause] Bugungi mavzu: Inflyatsiya nima va nega narxlar oshib boradi?",
       "start": 0.35,
-      "speech_end": 10.362,
-      "end": 10.912,
-      "duration": 10.562
+      "speech_end": 9.609,
+      "end": 10.159,
+      "duration": 9.809
     },
     {
       "index": 1,
       "id": "s02_intro_hook",
       "section": "1. INTRO — KIRISH",
       "text_display": "Tasavvur qiling: kecha 10 000 so‘mga sotib olgan mahsulotingizni bugun 12 000 so‘mga sotib olyapsiz.",
-      "tts_text": "Tasavvur qiling: kecha o'n ming so'mga sotib olgan mahsulotingizni, bugun o'n ikki ming so'mga sotib olyapsiz.",
-      "start": 10.912,
-      "speech_end": 19.059,
-      "end": 19.509,
-      "duration": 8.597
+      "tts_text": "Tasavvur qiling: kecha 10 000 so‘mga sotib olgan mahsulotingizni bugun 12 000 so‘mga sotib olyapsiz.",
+      "start": 10.159,
+      "speech_end": 15.802,
+      "end": 16.252,
+      "duration": 6.093
     },
     {
       "index": 2,
       "id": "s03_intro_question",
       "section": "1. INTRO — KIRISH",
       "text_display": "Mahsulot o‘zgarmadi. Lekin uning narxi oshdi. Nima sababdan? Bu hodisa iqtisodiyotda inflyatsiya deb ataladi.",
-      "tts_text": "Mahsulot o'zgarmadi. Lekin uning narxi oshdi. Nima sababdan? Bu hodisa iqtisodiyotda inflyatsiya deb ataladi.",
-      "start": 19.509,
-      "speech_end": 28.006,
-      "end": 28.506,
-      "duration": 8.997
+      "tts_text": "Mahsulot o‘zgarmadi. Lekin uning narxi oshdi. [pause] Nima sababdan? Bu hodisa iqtisodiyotda inflyatsiya deb ataladi.",
+      "start": 16.252,
+      "speech_end": 23.474,
+      "end": 23.974,
+      "duration": 7.722
     },
     {
       "index": 3,
       "id": "s04_intro_roadmap",
       "section": "1. INTRO — KIRISH",
       "text_display": "Bugun biz inflyatsiya nima ekanini, uning sabablari va kundalik hayotimizga qanday ta’sir qilishini tushunib olamiz.",
-      "tts_text": "Bugun biz inflyatsiya nima ekanini, uning sabablari, va kundalik hayotimizga qanday ta'sir qilishini tushunib olamiz.",
-      "start": 28.506,
-      "speech_end": 36.807,
-      "end": 37.457,
-      "duration": 8.951
+      "tts_text": "Bugun biz inflyatsiya nima ekanini, uning sabablari va kundalik hayotimizga qanday ta’sir qilishini tushunib olamiz.",
+      "start": 23.974,
+      "speech_end": 29.999,
+      "end": 30.649,
+      "duration": 6.675
     },
     {
       "index": 4,
       "id": "s05_def_core",
       "section": "2. INFLYATSIYA NIMA?",
       "text_display": "Inflyatsiya — iqtisodiyotda tovarlar va xizmatlar umumiy narx darajasining vaqt davomida oshishidir. Boshqacha aytganda, pulning xarid qobiliyati pasayadi.",
-      "tts_text": "Xo'sh, inflyatsiya nima? Inflyatsiya, bu iqtisodiyotda tovarlar va xizmatlar umumiy narx darajasining vaqt davomida oshishidir. Boshqacha aytganda, pulning xarid qobiliyati pasayadi.",
-      "start": 37.457,
-      "speech_end": 50.91,
-      "end": 51.36,
-      "duration": 13.903
+      "tts_text": "Xo‘sh, inflyatsiya nima? [pause] Inflyatsiya — iqtisodiyotda tovarlar va xizmatlar umumiy narx darajasining vaqt davomida oshishidir. Boshqacha aytganda, pulning xarid qobiliyati pasayadi.",
+      "start": 30.649,
+      "speech_end": 44.223,
+      "end": 44.673,
+      "duration": 14.024
     },
     {
       "index": 5,
       "id": "s06_def_example",
       "section": "2. INFLYATSIYA NIMA?",
       "text_display": "Masalan, avval 100 000 so‘mga bir nechta mahsulot sotib olish mumkin edi. Vaqt o‘tishi bilan aynan shu mahsulotlar uchun ko‘proq pul kerak bo‘ladi.",
-      "tts_text": "Masalan, avval yuz ming so'mga bir nechta mahsulot sotib olish mumkin edi. Vaqt o'tishi bilan, aynan shu mahsulotlar uchun ko'proq pul kerak bo'lishi mumkin. Demak, pul miqdori o'zgarmasa ham, uning xarid qobiliyati kamayishi mumkin.",
-      "start": 51.36,
-      "speech_end": 67.714,
-      "end": 68.364,
-      "duration": 17.003
+      "tts_text": "Masalan, avval 100 000 so‘mga bir nechta mahsulot sotib olish mumkin edi. Vaqt o‘tishi bilan aynan shu mahsulotlar uchun ko‘proq pul kerak bo‘lishi mumkin. Demak, pul miqdori o‘zgarmasa ham, uning xarid qobiliyati kamayishi mumkin.",
+      "start": 44.673,
+      "speech_end": 58.128,
+      "end": 58.778,
+      "duration": 14.105
     },
     {
       "index": 6,
       "id": "s07_cause1_demand",
       "section": "3. ASOSIY SABABLAR",
       "text_display": "1-sabab: Talabning oshishi. Odamlar mahsulotlarni ko‘proq sotib olishni xohlasa, lekin bozorda mahsulot yetarli bo‘lmasa, narxlar ko‘tariladi.",
-      "tts_text": "Inflyatsiyaning asosiy sabablari nimalardan iborat? Birinchisi: talabning oshishi. Agar odamlar mahsulotlarni ko'proq sotib olishni xohlasa, lekin bozorda mahsulot yetarli bo'lmasa, narxlar ko'tarilishi mumkin.",
-      "start": 68.364,
-      "speech_end": 83.876,
-      "end": 84.376,
-      "duration": 16.012
+      "tts_text": "Inflyatsiyaning asosiy sabablari nimalardan iborat? [pause] Birinchisi — talabning oshishi. Agar odamlar mahsulotlarni ko‘proq sotib olishni xohlasa, lekin bozorda mahsulot yetarli bo‘lmasa, narxlar ko‘tarilishi mumkin.",
+      "start": 58.778,
+      "speech_end": 72.612,
+      "end": 73.112,
+      "duration": 14.335
     },
     {
       "index": 7,
       "id": "s08_cause2_cost",
       "section": "3. ASOSIY SABABLAR",
       "text_display": "2-sabab: Ishlab chiqarish xarajatlari. Elektr energiyasi, transport, xomashyo va ishchi kuchi xarajatlari oshsa, mahsulot narxi ham oshadi.",
-      "tts_text": "Ikkinchisi: ishlab chiqarish xarajatlarining oshishi. Masalan, elektr energiyasi, transport, xomashyo va ishchi kuchi xarajatlari oshsa, korxonalar mahsulot narxini ham oshirishi mumkin.",
-      "start": 84.376,
-      "speech_end": 97.909,
-      "end": 98.409,
-      "duration": 14.033
+      "tts_text": "Ikkinchisi — ishlab chiqarish xarajatlarining oshishi. Masalan, elektr energiyasi, transport, xomashyo va ishchi kuchi xarajatlari oshsa, korxonalar mahsulot narxini ham oshirishi mumkin.",
+      "start": 73.112,
+      "speech_end": 84.909,
+      "end": 85.409,
+      "duration": 12.297
     },
     {
       "index": 8,
       "id": "s09_cause3_money",
       "section": "3. ASOSIY SABABLAR",
       "text_display": "3-sabab: Pul massasining tez o‘sishi. Pul miqdori mahsulot va xizmatlarga nisbatan tezroq oshsa, inflyatsion bosim kuchayadi.",
-      "tts_text": "Uchinchisi: pul massasining tez o'sishi. Iqtisodiyotdagi pul miqdori, ishlab chiqarilayotgan mahsulot va xizmatlarga nisbatan tezroq oshsa, bu ham inflyatsion bosimni kuchaytirishi mumkin.",
-      "start": 98.409,
-      "speech_end": 111.793,
-      "end": 112.443,
-      "duration": 14.034
+      "tts_text": "Uchinchisi — pul massasining tez o‘sishi. Iqtisodiyotdagi pul miqdori ishlab chiqarilayotgan mahsulot va xizmatlarga nisbatan tezroq oshsa, bu ham inflyatsion bosimni kuchaytirishi mumkin.",
+      "start": 85.409,
+      "speech_end": 96.823,
+      "end": 97.473,
+      "duration": 12.064
     },
     {
       "index": 9,
       "id": "s10_impact_daily",
       "section": "4. KUNDALIK HAYOTGA TA’SIRI",
       "text_display": "Inflyatsiya har bir insonning kundalik hayotiga ta’sir ko‘rsatadi: oziq-ovqat, kiyim-kechak, transport va xizmatlar narxi oshadi.",
-      "tts_text": "Inflyatsiya oddiy odamlarga qanday ta'sir qiladi? Inflyatsiya har bir insonning kundalik hayotiga ta'sir ko'rsatadi. Oziq-ovqat, kiyim-kechak, transport va boshqa xizmatlar narxi oshishi mumkin.",
-      "start": 112.443,
-      "speech_end": 126.59,
-      "end": 127.04,
-      "duration": 14.597
+      "tts_text": "Inflyatsiya oddiy odamlarga qanday ta’sir qiladi? [pause] Inflyatsiya har bir insonning kundalik hayotiga ta’sir ko‘rsatadi. Oziq-ovqat, kiyim-kechak, transport va boshqa xizmatlar narxi oshishi mumkin.",
+      "start": 97.473,
+      "speech_end": 109.823,
+      "end": 110.273,
+      "duration": 12.8
     },
     {
       "index": 10,
       "id": "s11_impact_income",
       "section": "4. KUNDALIK HAYOTGA TA’SIRI",
       "text_display": "Agar daromad narxlar o‘sishiga mos ravishda oshmasa, xarid qobiliyati pasayadi va har bir oilaning turmush darajasiga ta’sir qiladi.",
-      "tts_text": "Agar insonning daromadi narxlar o'sishiga mos ravishda oshmasa, uning xarid qobiliyati pasayadi. Shuning uchun inflyatsiya nafaqat iqtisodiy ko'rsatkich, balki har bir oilaning turmush darajasiga ta'sir qiluvchi muhim omildir.",
-      "start": 127.04,
-      "speech_end": 142.532,
-      "end": 143.182,
-      "duration": 16.142
+      "tts_text": "Agar insonning daromadi narxlar o‘sishiga mos ravishda oshmasa, uning xarid qobiliyati pasayadi. Shuning uchun inflyatsiya nafaqat iqtisodiy ko‘rsatkich, balki har bir oilaning turmush darajasiga ta’sir qiluvchi muhim omildir.",
+      "start": 110.273,
+      "speech_end": 124.605,
+      "end": 125.255,
+      "duration": 14.982
     },
     {
       "index": 11,
       "id": "s12_control_cb",
       "section": "5. QANDAY NAZORAT QILINADI?",
       "text_display": "Markaziy banklar foiz stavkalarini o‘zgartirish va pul-kredit siyosati orqali talab va narxlar barqarorligiga ta’sir ko‘rsatadi.",
-      "tts_text": "Inflyatsiyani qanday nazorat qilish mumkin? Markaziy banklar inflyatsiyani nazorat qilishda muhim rol o'ynaydi. Ular foiz stavkalarini o'zgartirish, va pul-kredit siyosatining boshqa vositalaridan foydalanish orqali, iqtisodiyotdagi talab va narxlar barqarorligiga ta'sir ko'rsatadi.",
-      "start": 143.182,
-      "speech_end": 163.133,
-      "end": 163.583,
-      "duration": 20.401
+      "tts_text": "Inflyatsiyani qanday nazorat qilish mumkin? [pause] Markaziy banklar inflyatsiyani nazorat qilishda muhim rol o‘ynaydi. Ular foiz stavkalarini o‘zgartirish va pul-kredit siyosatining boshqa vositalaridan foydalanish orqali iqtisodiyotdagi talab va narxlar barqarorligiga ta’sir ko‘rsatadi.",
+      "start": 125.255,
+      "speech_end": 144.383,
+      "end": 144.833,
+      "duration": 19.578
     },
     {
       "index": 12,
@@ -140,32 +141,32 @@
       "section": "5. QANDAY NAZORAT QILINADI?",
       "text_display": "Ishlab chiqarishni rivojlantirish, raqobatni kuchaytirish va mahsulot taklifini oshirish ham muhim ahamiyatga ega.",
       "tts_text": "Bundan tashqari, ishlab chiqarishni rivojlantirish, raqobatni kuchaytirish va mahsulot taklifini oshirish ham muhim ahamiyatga ega.",
-      "start": 163.583,
-      "speech_end": 172.392,
-      "end": 173.042,
-      "duration": 9.458
+      "start": 144.833,
+      "speech_end": 153.132,
+      "end": 153.782,
+      "duration": 8.949
     },
     {
       "index": 13,
       "id": "s14_summary",
       "section": "6. XULOSA",
       "text_display": "Xulosa: Inflyatsiya — narxlarning umumiy oshishi va pulning xarid qobiliyati pasayishi bo‘lib, moliyaviy qarorlarimizga ta’sir qiladi.",
-      "tts_text": "Xulosa qilib aytganda, inflyatsiya, bu narxlarning umumiy oshishi va pulning xarid qobiliyati pasayishidir. Uni tushunish har bir inson uchun muhim, chunki inflyatsiya bizning daromadimiz, xarajatlarimiz va kelajakdagi moliyaviy qarorlarimizga ta'sir qiladi.",
-      "start": 173.042,
-      "speech_end": 191.416,
-      "end": 191.916,
-      "duration": 18.875
+      "tts_text": "Xulosa qilib aytganda, inflyatsiya — narxlarning umumiy oshishi va pulning xarid qobiliyati pasayishidir. Uni tushunish har bir inson uchun muhim, chunki inflyatsiya bizning daromadimiz, xarajatlarimiz va kelajakdagi moliyaviy qarorlarimizga ta’sir qiladi.",
+      "start": 153.782,
+      "speech_end": 169.629,
+      "end": 170.129,
+      "duration": 16.347
     },
     {
       "index": 14,
       "id": "s15_outro",
       "section": "6. XULOSA",
       "text_display": "ECONOMICS UNLOCKED — Iqtisodiyot sirlarini ochamiz! Kanalimizni kuzatib boring.",
-      "tts_text": "Ekonomiks Anlokd kanalida biz iqtisodiyotning eng muhim tushunchalarini sodda va tushunarli tarzda o'rganishda davom etamiz. Agar siz ham iqtisodiyotni chuqurroq tushunishni istasangiz, kanalimizni kuzatib boring. Ekonomiks Anlokd: iqtisodiyot sirlarini ochamiz!",
-      "start": 191.916,
-      "speech_end": 210.234,
-      "end": 211.434,
-      "duration": 19.518
+      "tts_text": "Economics Unlocked kanalida biz iqtisodiyotning eng muhim tushunchalarini sodda va tushunarli tarzda o‘rganishda davom etamiz. Agar siz ham iqtisodiyotni chuqurroq tushunishni istasangiz, kanalimizni kuzatib boring. [pause] Economics Unlocked — iqtisodiyot sirlarini ochamiz!",
+      "start": 170.129,
+      "speech_end": 185.812,
+      "end": 187.012,
+      "duration": 16.884
     }
   ]
 }
